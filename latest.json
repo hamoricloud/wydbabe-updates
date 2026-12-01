@@ -1,7 +1,7 @@
 {
-  "notes" : "정식 서명·공증, 버전 안내",
-  "sha256" : "1e5cd387aa7566e5eb7b30ae20a9ee168c47dd027e15e3294c908f109ea67015",
-  "sig" : "\/7UBF26in22VEf8MecsaPx\/o+eh5qKdc0Sc3\/4ve8UXBZPL8\/4+3fe9n6euQaLNvF5Ui2jndfcIeR+yvhS4eAg==",
-  "v" : 17,
-  "zip" : "WYDBabe-17.zip"
+  "notes" : "캐릭터 12종(3D 모델), 상태별 행동과 팻말, 레코드판 같이 듣기, 같이 보는 액자, 아이템·옷, 숨기기 단축키(⌃⌥H), 소리·로고·마이크 렉 수정",
+  "sha256" : "7fbf51c62987c63d953f9bca199c3d17fa0427328e1870f0c367310dec83d333",
+  "sig" : "R5c7\/q5axy94UFHpfnvYR6b2JFVvOrBZloyY84v75WBDkBWoWsE0MIRr71e4htutSkm44BJCXq5A1zs9K2v7Cw==",
+  "v" : 18,
+  "zip" : "WYDBabe-18.zip"
 }
