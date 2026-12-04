@@ -1,7 +1,7 @@
 {
-  "notes" : "캐릭터 12종(3D 모델), 상태별 행동과 팻말, 레코드판 같이 듣기, 같이 보는 액자, 아이템·옷, 숨기기 단축키(⌃⌥H), 소리·로고·마이크 렉 수정",
-  "sha256" : "7fbf51c62987c63d953f9bca199c3d17fa0427328e1870f0c367310dec83d333",
-  "sig" : "R5c7\/q5axy94UFHpfnvYR6b2JFVvOrBZloyY84v75WBDkBWoWsE0MIRr71e4htutSkm44BJCXq5A1zs9K2v7Cw==",
-  "v" : 18,
-  "zip" : "WYDBabe-18.zip"
+  "notes" : "숲속 통나무 책상·초록 테마, 캐릭터 크기 통일(수달 크기)·카피바라·햄스터·곰·토끼 모양 다듬기, 눈부신 흰색 줄이기, 낙서장·입력창 새 디자인, 기능 창 토글·맨 앞에 뜨기",
+  "sha256" : "6591845628e91bbda0907c7da5e85d91eec0e82ecd6585b3e67f41b40ecee0e2",
+  "sig" : "rNtMUa0DB+H9ig\/MUmwcGHiv5r+a6QoWgFLRTB2+IjZQ5nGto\/8u9umEmyxicSaUsIHYFm8KSII4p6QIlVfGBw==",
+  "v" : 19,
+  "zip" : "WYDBabe-19.zip"
 }
