@@ -1,7 +1,7 @@
 {
   "notes" : "업데이트 받기 고침, 일정 새로(날짜 눌러 추가·기간 막대·일정 색), 마이크 뮤트, 낙서 색상표 고침·받은 낙서 두 번 클릭으로 치우기, 렉 줄이기",
-  "sha256" : "861bb5eef27e2e9a20f06eae1560785cf3232469881f05a92bdf02016345a8c2",
-  "sig" : "29iLeY3nF9RePH3U5caEl+fOvj+ldgTqjRE\/RTkrR4kchslJ9fyyb7VWpmahs1TXggtW8YIUF9Yfy47YcUkAAA==",
-  "v" : 22,
-  "zip" : "WYDBabe-22.zip"
+  "sha256" : "5f59083a1415beaa5835ae18a7416365750520addd5e552232ef4305c135d746",
+  "sig" : "IENkBh+egUjb9RpfRDQB14QA79fPf6Ok9ka47oEWlgaSjX+RfUezIRafIlwTd\/w9fqQvV4aKoVuoqp\/m2pWTCg==",
+  "v" : 23,
+  "zip" : "WYDBabe-23.zip"
 }
