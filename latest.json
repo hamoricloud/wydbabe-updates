@@ -1,7 +1,7 @@
 {
-  "notes" : "숲속 통나무 책상·초록 테마, 캐릭터 크기 통일(수달 크기)·카피바라·햄스터·곰·토끼 모양 다듬기, 눈부신 흰색 줄이기, 낙서장·입력창 새 디자인, 기능 창 토글·맨 앞에 뜨기",
-  "sha256" : "0ef65af44f1643dea1b2798a891f206095dbf22d7c41d45ce6dfdffabe783054",
-  "sig" : "gI+mVM\/ZVZiCR8hc82LOEUETvItrlWniUKeJ+prwBi0R65V2XjMHmalUNMzlcMMW1nCDdvgfyMmOXQMAM95SBg==",
-  "v" : 21,
-  "zip" : "WYDBabe-21.zip"
+  "notes" : "업데이트 받기 고침, 일정 새로(날짜 눌러 추가·기간 막대·일정 색), 마이크 뮤트, 낙서 색상표 고침·받은 낙서 두 번 클릭으로 치우기, 렉 줄이기",
+  "sha256" : "861bb5eef27e2e9a20f06eae1560785cf3232469881f05a92bdf02016345a8c2",
+  "sig" : "29iLeY3nF9RePH3U5caEl+fOvj+ldgTqjRE\/RTkrR4kchslJ9fyyb7VWpmahs1TXggtW8YIUF9Yfy47YcUkAAA==",
+  "v" : 22,
+  "zip" : "WYDBabe-22.zip"
 }
