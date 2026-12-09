@@ -1,7 +1,7 @@
 {
-  "notes" : "업데이트 받기 고침, 일정 새로(날짜 눌러 추가·기간 막대·일정 색), 마이크 뮤트, 낙서 색상표 고침·받은 낙서 두 번 클릭으로 치우기, 렉 줄이기",
-  "sha256" : "5f59083a1415beaa5835ae18a7416365750520addd5e552232ef4305c135d746",
-  "sig" : "IENkBh+egUjb9RpfRDQB14QA79fPf6Ok9ka47oEWlgaSjX+RfUezIRafIlwTd\/w9fqQvV4aKoVuoqp\/m2pWTCg==",
-  "v" : 23,
-  "zip" : "WYDBabe-23.zip"
+  "notes" : "레코드 TV(유튜브 화면·옮기기), 각진 선글라스·안경, 게임·씻기 동작, 낙서 동그라미 포인터, 💌 문의·신고 메뉴, 통화 하루 10분 안내",
+  "sha256" : "478f307a13604aca9764a192a2c662de8492b3da89af8c765628cadaa594fd64",
+  "sig" : "1B4EeFj6WxET+rXsDuk6wJPWeOaX+C+2jfHdWhvZtbpaf602AtZUV0ZdBkIhCq1rWqn2PGyhiKBGf+itClUmCg==",
+  "v" : 24,
+  "zip" : "WYDBabe-24.zip"
 }
