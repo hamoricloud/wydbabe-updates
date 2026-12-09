@@ -1,0 +1,46 @@
+# 1회용: 작성자 이메일을 고친 뒤 릴리스 태그를 새 커밋으로 옮긴다. 끝나면 이 파일은 지운다.
+name: retag-once
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/retag-once.yml]
+permissions:
+  contents: write
+jobs:
+  retag:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - run: |
+          set -euo pipefail
+          while read -r t s; do
+            [ -z "$t" ] && continue
+            git tag -f "$t" "$s"
+            git push -f origin "refs/tags/$t"
+          done <<'LIST'
+          v3 265a38fad0b4393c3897577dacbc70e19d9ff4ec
+          v4 9f3c18a44f34e7387041ae90a345193f51ae969e
+          v5 7d376e691e400b9989fb6ecfc28a218d5d4a7218
+          v6 ac32ff42dfa7fee36d8d8e7f38bcaa2e62e4c6f8
+          v8 22f4268a7d13bc22315416c24d375bb8afb5ea16
+          v9 7af0631468fb3c1cfbd7596b29880688eb3f183d
+          v10 b81b478e1ab7ae25509d94b04bd280f262683a60
+          v11 0db33e07044821b513b50b87fae6869e350ad336
+          v12 9386eb597318029103806b3890340041ffae34af
+          v13 0cfdd8e8b31e7675fa4f0ecee10e44304c5748e9
+          v14 a6ff7f5c737028f8841e1f559bb8b84378289d0f
+          v15 9ed598efe4200e0174ccfe5247225ef8136a241e
+          v16 78a2603449b95e878e7e3342e14218a8dbffbabb
+          v17 210edf685b77e392bce1c3abe239fb0c12eb94cb
+          v18 07f4da6b72ff30bf76a77912f053783532c046dc
+          v19 176ba82cfdb76347a885a22094993e3f82aa38ce
+          v20 6f1ed1d5c1bf98fe777dcae0d885a4c4a1706551
+          v21 c32fd23f7d7de28627131155dcdf82cac238b35f
+          v22 19b3ffabc0f7f6ce12d37d3e33fc766ba1e447d4
+          v23 223c0fa1d503f4af1b0cb425d05faefc5a1e1c8a
+          v24 b770fbd71fec15728c22b8f983a357100923108e
+          LIST
+          echo "RETAG OK"
