@@ -1,7 +1,7 @@
 {
-  "notes" : "레코드 TV(유튜브 화면·옮기기), 각진 선글라스·안경, 게임·씻기 동작, 낙서 동그라미 포인터, 💌 문의·신고 메뉴, 통화 하루 10분 안내",
-  "sha256" : "478f307a13604aca9764a192a2c662de8492b3da89af8c765628cadaa594fd64",
-  "sig" : "1B4EeFj6WxET+rXsDuk6wJPWeOaX+C+2jfHdWhvZtbpaf602AtZUV0ZdBkIhCq1rWqn2PGyhiKBGf+itClUmCg==",
-  "v" : 24,
-  "zip" : "WYDBabe-24.zip"
+  "notes" : "App Store판과 버전 맞춤, 업데이트 안내 문구 정리, 서버 과사용 방지, 영화풍 \"곧 출시\" 표시 정리",
+  "sha256" : "e94f3ae64de89006f6061b24c394c5be96c6dd86bcbf956a99b11125415e84ea",
+  "sig" : "kJlf+hQEqoEORYx0IrfFeAuDGQXGkZVrUBFvZBZypZsUM2TjiYVWK7J5uWAGIz1FhnZ8I4Pf4Upoj3CwdD2+DQ==",
+  "v" : 25,
+  "zip" : "WYDBabe-25.zip"
 }
