@@ -1,7 +1,7 @@
 {
-  "notes" : "App Store판과 버전 맞춤, 업데이트 안내 문구 정리, 서버 과사용 방지, 영화풍 \"곧 출시\" 표시 정리",
-  "sha256" : "e94f3ae64de89006f6061b24c394c5be96c6dd86bcbf956a99b11125415e84ea",
-  "sig" : "kJlf+hQEqoEORYx0IrfFeAuDGQXGkZVrUBFvZBZypZsUM2TjiYVWK7J5uWAGIz1FhnZ8I4Pf4Upoj3CwdD2+DQ==",
-  "v" : 25,
-  "zip" : "WYDBabe-25.zip"
+  "notes" : "연결 창 새로(코드 → 연결 → 꾸미기), 연결 끊기면 연결 창 자동, 화장실 팻말 깨짐 고침, 마이크 끊김 줄임, 메뉴에 내 상태 이모지",
+  "sha256" : "e0ca46e0ac99fef09a7f5602a3454738c302f2f90867d62c76ab079773042829",
+  "sig" : "CUMvyiswnIYBpVH3QYJl03Q7KMARzcz9J2igv9vq7UtZIxipkvhE4vdWtROV8F01bsl\/tbqgXWB+hAVp289ODw==",
+  "v" : 27,
+  "zip" : "WYDBabe-27.zip"
 }
